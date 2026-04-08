@@ -1,0 +1,196 @@
+{
+	"pages": [
+		{
+			"path": "pages/auth/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/auth/register",
+			"style": {
+				"navigationBarTitleText": "注册",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/home/index",
+			"style": {
+				"navigationBarTitleText": "智医扫",
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/upload/index",
+			"style": {
+				"navigationBarTitleText": "上传影像"
+			}
+		},
+		{
+			"path": "pages/analysis/processing",
+			"style": {
+				"navigationBarTitleText": "AI 分析",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/analysis/result",
+			"style": {
+				"navigationBarTitleText": "分析结果",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/report/list",
+			"style": {
+				"navigationBarTitleText": "报告列表"
+			}
+		},
+		{
+			"path": "pages/medical/index",
+			"style": {
+				"navigationBarTitleText": "就医辅助"
+			}
+		},
+		{
+			"path": "pages/medical/hospital",
+			"style": {
+				"navigationBarTitleText": "医院详情"
+			}
+		},
+		{
+			"path": "pages/profile/index",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/profile/medical-record",
+			"style": {
+				"navigationBarTitleText": "健康档案"
+			}
+		},
+		{
+			"path": "pages/profile/settings",
+			"style": {
+				"navigationBarTitleText": "设置"
+			}
+		},
+		{
+			"path": "pages/profile/edit",
+			"style": {
+				"navigationBarTitleText": "编辑资料"
+			}
+		},
+		{
+			"path": "pages/payment/index",
+			"style": {
+				"navigationBarTitleText": "充值"
+			}
+		},
+		{
+			"path": "pages/payment/history",
+			"style": {
+				"navigationBarTitleText": "充值记录"
+			}
+		},
+		{
+			"path": "pages/common/protocol",
+			"style": {
+				"navigationBarTitleText": "用户协议",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/admin/login",
+			"style": {
+				"navigationBarTitleText": "管理后台登录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/admin/index",
+			"style": {
+				"navigationBarTitleText": "管理后台",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/admin/user",
+			"style": {
+				"navigationBarTitleText": "用户管理",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/admin/report",
+			"style": {
+				"navigationBarTitleText": "报告管理",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/admin/package",
+			"style": {
+				"navigationBarTitleText": "套餐管理",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/admin/recharge",
+			"style": {
+				"navigationBarTitleText": "充值记录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/admin/setting",
+			"style": {
+				"navigationBarTitleText": "系统配置",
+				"navigationStyle": "custom"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "MediScan",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"navigationBarShadowColor": "#E8E8E8",
+		"backgroundColor": "#F5F7FA"
+	},
+	"tabBar": {
+		"color": "#999999",
+		"selectedColor": "#007AFF",
+		"borderStyle": "black",
+		"backgroundColor": "#FFFFFF",
+		"list": [
+			{
+				"pagePath": "pages/home/index",
+				"text": "首页",
+				"iconPath": "static/tabbar/home.png",
+				"selectedIconPath": "static/tabbar/home.png"
+			},
+			{
+				"pagePath": "pages/report/list",
+				"text": "报告",
+				"iconPath": "static/tabbar/report.png",
+				"selectedIconPath": "static/tabbar/report.png"
+			},
+			{
+				"pagePath": "pages/medical/index",
+				"text": "就医",
+				"iconPath": "static/tabbar/medical.png",
+				"selectedIconPath": "static/tabbar/medical.png"
+			},
+			{
+				"pagePath": "pages/profile/index",
+				"text": "我的",
+				"iconPath": "static/tabbar/profile.png",
+				"selectedIconPath": "static/tabbar/profile.png"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}

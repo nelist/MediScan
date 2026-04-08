@@ -1,0 +1,73 @@
+/* MediScan 全局样式变量 */
+
+/* 主题色 */
+$primary-color: #007AFF;
+$success-color: #34C759;
+$warning-color: #FF9500;
+$error-color: #FF3B30;
+$info-color: #8E8E93;
+
+/* 文字颜色 */
+$text-color-primary: #333333;
+$text-color-secondary: #666666;
+$text-color-tertiary: #999999;
+$text-color-inverse: #FFFFFF;
+$text-color-disabled: #C7C7CC;
+
+/* 背景色 */
+$bg-color-primary: #FFFFFF;
+$bg-color-secondary: #F8F8F8;
+$bg-color-tertiary: #F2F2F7;
+$bg-color-mask: rgba(0, 0, 0, 0.4);
+
+/* 边框颜色 */
+$border-color: #E5E5E5;
+$border-color-light: #F2F2F2;
+
+/* 圆角 */
+$border-radius-sm: 4px;
+$border-radius-base: 8px;
+$border-radius-lg: 12px;
+$border-radius-xl: 16px;
+$border-radius-circle: 50%;
+
+/* 间距 */
+$spacing-xs: 8px;
+$spacing-sm: 12px;
+$spacing-base: 16px;
+$spacing-lg: 20px;
+$spacing-xl: 24px;
+$spacing-xxl: 32px;
+
+/* 字体大小 */
+$font-size-xs: 24rpx;
+$font-size-sm: 26rpx;
+$font-size-base: 28rpx;
+$font-size-lg: 32rpx;
+$font-size-xl: 36rpx;
+$font-size-xxl: 40rpx;
+
+/* 风险等级颜色 */
+$risk-low-color: #34C759;
+$risk-low-bg: #E8F9ED;
+$risk-medium-color: #FF9500;
+$risk-medium-bg: #FFF4E5;
+$risk-high-color: #FF3B30;
+$risk-high-bg: #FFE5E5;
+
+/* 阴影 */
+$shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.06);
+$shadow-base: 0 4rpx 12rpx rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 8rpx 24rpx rgba(0, 0, 0, 0.12);
+
+/* 按钮高度 */
+$button-height-sm: 56rpx;
+$button-height-base: 80rpx;
+$button-height-lg: 96rpx;
+
+/* 顶部安全区 */
+$nav-height: 88rpx;
+$status-bar-height: 0;
+
+/* 底部安全区 */
+$tab-bar-height: 100rpx;

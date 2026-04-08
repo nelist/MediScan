@@ -1,0 +1,50 @@
+# MediScan Git Ignore
+
+## Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## uni-app
+unpackage/
+dist/
+.DS_Store
+
+## IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+## Backend (dotnet)
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+
+## Database
+*.db
+*.sqlite
+
+## Logs
+logs/
+*.log
+
+## Environment
+.env
+.env.local
+.env.*.local
+
+## Misc
+*.zip
+*.rar
+*.7z
+backup/
+temp/
+tmp/
